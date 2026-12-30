@@ -1,0 +1,2 @@
+# Preserve verified source, lock manifests and hashes byte-for-byte on Windows.
+* -text

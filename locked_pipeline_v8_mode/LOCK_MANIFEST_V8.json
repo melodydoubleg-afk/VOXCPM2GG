@@ -1,0 +1,48 @@
+{
+  "version": "v8.0-BRANDED-LOCKED",
+  "locked_at": "2026-12-05T02:47:28.051295+00:00",
+  "code_files": {
+    "run_v8_mode.py": "fada1ab5a53095ee8f6a358a0d97200825179ae83c902df7bf44b61088007c3d",
+    "khmer_dub_pro_cli.py": "9b551e72f7142029b0543f3fe657acf4edf8e38ff5997e349430321f16091456",
+    "avsd_movie_diarizer.py": "6e3597a263af340b60ab0e7970294caaf32c11e71d987aba23f2c90e989d9ac0",
+    "precision_turn_builder.py": "e028e34831e33ee6c8798ff94a54c9bdf155ee63a55949525a8bf4887e2cf624",
+    "cast_manager.py": "6955b367cce05ac387451b7fe9bf4d319635734812f98de50648dc7f319fb05c",
+    "video_orientation.py": "c3129448b27de80c111d7221fb1b54af73b6c7ab27d750bbbf43bd2fe64bc2bb",
+    "ocr_strip_worker.py": "62ce3007c48488af05e008907545e45c067e005931bc23642e4de94420ced352",
+    "funasr_worker.py": "6a50136211cf288d2aa14a6f7d1b2642c83eb3dbc777994ceb5132552578b60e",
+    "voxcpm2_turbo.py": "9a0db3980af0f5e4bc83050845a3c1d49d4f6197f2b2bfa290c03f116f7466cc",
+    "visual_face_worker.py": "2d1c5c775992c23b048b31ace3a985a2f62a7f662aeeecb864c9457fd211b1c2",
+    "references\\four_voices_manifest.json": "80aaddda6bd1cbc9ca75ba8887e4a09a2011e7fd92a0f6753b1dac722d37e286",
+    "branding_assets\\promelody\\promelody_halo_296.png": "08819abd6f6a89cf02857b488fcd7062716bd887f622556f3f92910c94d5aa31",
+    "branding_assets\\promelody\\promelody_badge_static_264x348.png": "529e835ac4a26da2f227c6d56f2edb5cf8cf7f31b3265c8b938a99bfcc78c1f5",
+    "branding_assets\\promelody\\promelody_watermark_diag.png": "d78f6f90708434a3428cb0b2b39aff9efc2865492194a06d75fd557887be2b8f",
+    "branding_assets\\kroeung\\kroeung_halo_296.png": "5de42c40f0bca51148da28102ab9eb10c6a9294eb624e88a1bdb79be1e20c11f",
+    "branding_assets\\kroeung\\kroeung_badge_static_264x348.png": "d46eb4d4090afe68f3ecd96321e6f2c3ea1859914ab5c540bd4738cd5fe5ee7b",
+    "branding_assets\\kroeung\\kroeung_watermark_diag.png": "ab336536c0d490ec72075628183cd5243645d6148a6e3861ccae2fa0bcb850de",
+    "branding_assets\\aetherwalk\\aetherwalk_halo_296.png": "d27b3c58b3e0323dbbc7ea442dcb16f467a9d09395452a35251cc4f827639ea2",
+    "branding_assets\\aetherwalk\\aetherwalk_badge_static_264x348.png": "47b9eb4f5a787cf4b54dcafff358a9be9103c67464178aeda9e48affccae5773",
+    "branding_assets\\aetherwalk\\aetherwalk_watermark_diag.png": "67f87a5a57c305aa098b1637df3e339f781f0ac1f4d49cd07e17f37e8e533b6e"
+  },
+  "voice_files": {
+    "03_male_cold_ceo.wav": {
+      "path": "references/10_new_voices_preview/03_male_cold_ceo.wav",
+      "sha256": "6c238c98228b9aa4ea21971279def304524fe0fecb09f91115dce4fd8d82ce93"
+    },
+    "user_drama_male_new.wav": {
+      "path": "references/user_drama_male_new.wav",
+      "sha256": "0de8b35891387dd71da5ce1fa72d340a36b8be8648eb1cbc51d6179698c12f59"
+    },
+    "voice_02_heroine_female.wav": {
+      "path": "references/new_5_voices/voice_02_heroine_female.wav",
+      "sha256": "5e1f5326a652d19a01edcb859dda3a0816ed18b15795754605f4460eabf0be1d"
+    },
+    "09_female_lively_friend.wav": {
+      "path": "references/10_new_voices_preview/09_female_lively_friend.wav",
+      "sha256": "0443e2bacedc9b96f826d16985fbcce7060bc8b7def930f1e52575a4891f68ad"
+    },
+    "user_male_voice_3.wav": {
+      "path": "references/user_male_voice_3.wav",
+      "sha256": "7ef3f03e83ac1cecafbb31972a783bca4a7a2a9a495623debd79c68043f2faa8"
+    }
+  }
+}

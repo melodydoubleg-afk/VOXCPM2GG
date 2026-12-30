@@ -1,0 +1,32 @@
+{
+  "version": "19.0-LOCKED",
+  "locked_at": "2026-12-03T14:21:53.024254+00:00",
+  "code_files": {
+    "khmer_dub_pro_cli.py": "9b551e72f7142029b0543f3fe657acf4edf8e38ff5997e349430321f16091456",
+    "avsd_movie_diarizer.py": "6e3597a263af340b60ab0e7970294caaf32c11e71d987aba23f2c90e989d9ac0",
+    "precision_turn_builder.py": "e028e34831e33ee6c8798ff94a54c9bdf155ee63a55949525a8bf4887e2cf624",
+    "cast_manager.py": "6955b367cce05ac387451b7fe9bf4d319635734812f98de50648dc7f319fb05c",
+    "video_orientation.py": "c3129448b27de80c111d7221fb1b54af73b6c7ab27d750bbbf43bd2fe64bc2bb",
+    "ocr_strip_worker.py": "62ce3007c48488af05e008907545e45c067e005931bc23642e4de94420ced352",
+    "funasr_worker.py": "6a50136211cf288d2aa14a6f7d1b2642c83eb3dbc777994ceb5132552578b60e",
+    "voxcpm2_turbo.py": "9a0db3980af0f5e4bc83050845a3c1d49d4f6197f2b2bfa290c03f116f7466cc",
+    "visual_face_worker.py": "2d1c5c775992c23b048b31ace3a985a2f62a7f662aeeecb864c9457fd211b1c2"
+  },
+  "voice_files": {
+    "05_male_friendly_bestfriend.wav": "1643f722b4dc42c6dad90e948232d0c96afcb562cca3230dd5d6272cf601a121",
+    "03_male_cold_ceo.wav": "6c238c98228b9aa4ea21971279def304524fe0fecb09f91115dce4fd8d82ce93",
+    "movie_06_female_ref.wav": "bc36ee308fa584d43c93d85734b60c2db9d16782fcf2275abc1b09899934405f",
+    "voice_03_master_elder.wav": "8843f950e4a9c1d5984b3d03f7b1ee85c465142123494376e740559331d7d906",
+    "06_female_gentle_heroine.wav": "f711bf33b4b8e7c00d9b41f0ef7135958842780dd3ccd2e58c7b758f27068186",
+    "voice_02_heroine_female.wav": "5e1f5326a652d19a01edcb859dda3a0816ed18b15795754605f4460eabf0be1d",
+    "voice_01_hero_male.wav": "7fae3ed18e69c3b02cfd49b62bfe5197d52fc198ad17b8bf450da3914a0d8ce5",
+    "09_female_lively_friend.wav": "0443e2bacedc9b96f826d16985fbcce7060bc8b7def930f1e52575a4891f68ad",
+    "08_female_warm_mother.wav": "ef03dbdcd2329f0cdd415d1a6041c80c057f779ab5c282c94b2256bdb53d833d",
+    "pro_drama_female_ref.wav": "3826eba4bb5229d19f103077d6550b52b35a9385d1cfd2d79cd9b7d77b5be35e",
+    "10_female_sweet_young.wav": "534f9dfc3012f4373daa71f2217292b722847ea0257576fadd74383bdf545127",
+    "user_drama_male_new.wav": "0de8b35891387dd71da5ce1fa72d340a36b8be8648eb1cbc51d6179698c12f59",
+    "user_male_voice_3.wav": "7ef3f03e83ac1cecafbb31972a783bca4a7a2a9a495623debd79c68043f2faa8",
+    "04_male_villain_thug.wav": "7b50f2de6b0b4d50856528652bd433ab3fd0d0ca1b10a8124448a30254c944b2",
+    "01_male_young_hero.wav": "ede218b1985e40dbaad5817ddc812096494e91a6f8b141d6ffef31aafb9f7d82"
+  }
+}

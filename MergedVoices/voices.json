@@ -1,0 +1,240 @@
+{
+  "P01": {
+    "file": "P01_HEROINE_FEMALE_v20clean.wav",
+    "gender": "FEMALE",
+    "label": "P01 · HEROINE_FEMALE",
+    "sha256": "134fd726818a81214fb574524e3d87f9ca550eab10ad28e931a0e9cf0fdfa4f4",
+    "alternate": null
+  },
+  "P02": {
+    "file": "P02_voice_03_master_elder.wav",
+    "gender": "MALE",
+    "label": "P02 · ELDER_MALE",
+    "sha256": "8843f950e4a9c1d5984b3d03f7b1ee85c465142123494376e740559331d7d906",
+    "alternate": null
+  },
+  "P03": {
+    "file": "P03_PACK_F2_GENTLE_v20clean.wav",
+    "gender": "FEMALE",
+    "label": "P03 · PACK_F2_GENTLE",
+    "sha256": "cf67a9679dd1a41ecc6575d98ce036681f871b16d0582fa0fe3d158774ee4eab",
+    "alternate": "F2"
+  },
+  "P04": {
+    "file": "P04_CEO_MALE_v20clean.wav",
+    "gender": "MALE",
+    "label": "P04 · CEO_MALE",
+    "sha256": "c2a14b0ee6ae256f179e36fbb9e0585ffa5fe7f843f0cc235529296310e91a7c",
+    "alternate": null
+  },
+  "P05": {
+    "file": "P05_USER_DRAMA_MALE_v20clean.wav",
+    "gender": "MALE",
+    "label": "P05 · USER_DRAMA_MALE",
+    "sha256": "437e9e675ea0665fa32d9893efa52e7ec082e07950b950aa0476b6e62431debe",
+    "alternate": null
+  },
+  "P06": {
+    "file": "P06_PACK_M8_YOUTHFUL_v20clean.wav",
+    "gender": "MALE",
+    "label": "P06 · PACK_M8_YOUTHFUL",
+    "sha256": "33ab024db2b037c16f236c96e2ce197f205db17de772ba7b03639c2575b4bf6e",
+    "alternate": "M8"
+  },
+  "P07": {
+    "file": "P07_PACK_S5_GRACEFUL_v20clean.wav",
+    "gender": "FEMALE",
+    "label": "P07 · PACK_S5_GRACEFUL",
+    "sha256": "cfd2492ca7b02c5278a6a1a83ae987dd0ec39d8f1d2cc822d7a44078ea8c027a",
+    "alternate": "S5"
+  },
+  "P08": {
+    "file": "P08_pro_drama_female_ref.wav",
+    "gender": "FEMALE",
+    "label": "P08 · PRO_DRAMA_FEMALE",
+    "sha256": "3826eba4bb5229d19f103077d6550b52b35a9385d1cfd2d79cd9b7d77b5be35e",
+    "alternate": null
+  },
+  "P09": {
+    "file": "P09_PACK_F1_SENIOR_v20clean.wav",
+    "gender": "FEMALE",
+    "label": "P09 · PACK_F1_SENIOR",
+    "sha256": "058601fcbaf9dbd479d7c2816985c6a391f095b540b86e83de4b381e24d04ee8",
+    "alternate": "F1"
+  },
+  "P10": {
+    "file": "P10_PACK_F5_ACTION_v20clean.wav",
+    "gender": "FEMALE",
+    "label": "P10 · PACK_F5_ACTION",
+    "sha256": "629bdf1e4c19bca51a2899b93d984edfbb46c4ab44aaf6178e02e7eddc32e89c",
+    "alternate": "F5"
+  },
+  "P11": {
+    "file": "P11_GENTLE_LADY_FEMALE_v20clean.wav",
+    "gender": "FEMALE",
+    "label": "P11 · GENTLE_LADY_FEMALE",
+    "sha256": "d65f346fbd539b4777f427af0e2fc768029cfc68e3e2f8134f402a14165a124d",
+    "alternate": null
+  },
+  "P12": {
+    "file": "P12_PACK_M4_WHISPER_v20clean.wav",
+    "gender": "MALE",
+    "label": "P12 · PACK_M4_WHISPER",
+    "sha256": "c8c61b03091cabb7cb0f74fd2a9da7e35ce95eb0296a2cb134f0a3d742b08ccd",
+    "alternate": "M4"
+  },
+  "P14": {
+    "file": "P14_USER_NOBLE_MALE_v20clean.wav",
+    "gender": "MALE",
+    "label": "P14 · USER_NOBLE_MALE",
+    "sha256": "b23199dd35582b747cfebab7c09fcbd6b35d8b9de6c3bc81f33c60496557e664",
+    "alternate": null
+  },
+  "P15": {
+    "file": "P15_SWEET_YOUNG_FEMALE_v20clean.wav",
+    "gender": "FEMALE",
+    "label": "P15 · SWEET_YOUNG_FEMALE",
+    "sha256": "48fd84ddb7a07863b698d6b3f0861d5ff23204f7876857b65a8094dc9a998f6b",
+    "alternate": null
+  },
+  "P16": {
+    "file": "P16_MATURE_MOTHER_FEMALE_v20clean.wav",
+    "gender": "FEMALE",
+    "label": "P16 · MATURE_MOTHER_FEMALE",
+    "sha256": "321310ccb65b5da52f121b97f33b3ea73d850dee9bca4bdb943c99213581ad6a",
+    "alternate": null
+  },
+  "P17": {
+    "file": "P17_LIVELY_FEMALE_v20clean.wav",
+    "gender": "FEMALE",
+    "label": "P17 · LIVELY_FEMALE",
+    "sha256": "c219422c92178c3d2b2dc924fe2f98bfcc9b4aef6081bb5fbabf5e8173b8c811",
+    "alternate": null
+  },
+  "F1_heroine_female": {
+    "file": "F1_heroine_female.wav",
+    "gender": "FEMALE",
+    "label": "F1 heroine female",
+    "sha256": "caeb4b66e18dea2a0b611cf46140448947a60c317cd883a2f7d5a2f66faf8401",
+    "alternate": null
+  },
+  "F2_sweet_romantic": {
+    "file": "F2_sweet_romantic.wav",
+    "gender": "FEMALE",
+    "label": "F2 sweet romantic",
+    "sha256": "f17256c5a0757065c03bb8cff5480c7e275f8a654e85db48a3bb4ccda27d9dc9",
+    "alternate": null
+  },
+  "F3_strong_independent": {
+    "file": "F3_strong_independent.wav",
+    "gender": "FEMALE",
+    "label": "F3 strong independent",
+    "sha256": "e986c18667cdd37c64156433e490682450e07024ded4388f9173d0f9a39d0e68",
+    "alternate": null
+  },
+  "F4_emotional_drama": {
+    "file": "F4_emotional_drama.wav",
+    "gender": "FEMALE",
+    "label": "F4 emotional drama",
+    "sha256": "79a075d7983f9d84932f9239780291db55ac1ae5194fcc6f6eb9d5c2b4a8aa8a",
+    "alternate": null
+  },
+  "F7_pure_youthful": {
+    "file": "F7_pure_youthful.wav",
+    "gender": "FEMALE",
+    "label": "F7 pure youthful",
+    "sha256": "2f5c0bdefc7f0a447224ed7fd4a173a89538984357565645590273b6e4dc27eb",
+    "alternate": null
+  },
+  "M2_hero_male": {
+    "file": "M2_hero_male.wav",
+    "gender": "MALE",
+    "label": "M2 hero male",
+    "sha256": "a59dfed721a7a63b0206eb1b19a25085cb3a86c15bf39f9f2c62a2d5a6b03668",
+    "alternate": null
+  },
+  "M4_horror_whisper": {
+    "file": "M4_horror_whisper.wav",
+    "gender": "MALE",
+    "label": "M4 horror whisper",
+    "sha256": "c6cd720ff73b4ad4ee92e7e27576f752fdf943d09638a49a737a4a28b4b349bb",
+    "alternate": null
+  },
+  "M5_confident_action": {
+    "file": "M5_confident_action.wav",
+    "gender": "MALE",
+    "label": "M5 confident action",
+    "sha256": "dafb5289c70420aaec8df24ce4b694fe0664e35f7862e84b710b3743eef46786",
+    "alternate": null
+  },
+  "M7_brooding_antihero": {
+    "file": "M7_brooding_antihero.wav",
+    "gender": "MALE",
+    "label": "M7 brooding antihero",
+    "sha256": "3b5d138495d5ff514bc84769b767a05120b1f0b7d56c0010cbf238d9f42b26a2",
+    "alternate": null
+  },
+  "M8_youthful_charming": {
+    "file": "M8_youthful_charming.wav",
+    "gender": "MALE",
+    "label": "M8 youthful charming",
+    "sha256": "71a944d0a7b9b3f15e3bfb0a7ba01c86d8ceedc8138fb31da737bd8f707dcec3",
+    "alternate": null
+  },
+  "child_02_young_boy": {
+    "file": "child_02_young_boy.wav",
+    "gender": "MALE",
+    "label": "child 02 young boy",
+    "sha256": "5134392a6fa9c53c54e456bf20c1811c8d6f57bc6955c69532641861aec0003f",
+    "alternate": null
+  },
+  "dad_01_warm_father": {
+    "file": "dad_01_warm_father.wav",
+    "gender": "MALE",
+    "label": "dad 01 warm father",
+    "sha256": "affcbcda81b955c37e0e8f226de5eabe3a116851e1d5f9ff6bc6369e0460b992",
+    "alternate": null
+  },
+  "female_lead_F5_brave_action": {
+    "file": "female_lead_F5_brave_action.wav",
+    "gender": "FEMALE",
+    "label": "female lead F5 brave action",
+    "sha256": "3ed1d6ccda58e9d623ad5a77f445b1aa257f687a61f4920d8a30ce2ee271c53b",
+    "alternate": null
+  },
+  "female_lead_S2_pure_sunshine": {
+    "file": "female_lead_S2_pure_sunshine.wav",
+    "gender": "FEMALE",
+    "label": "female lead S2 pure sunshine",
+    "sha256": "bf74d83fb35ce65e0ebe9f6306179528f6c2ccfa7a9cf6c3a190e4cec874460d",
+    "alternate": null
+  },
+  "female_lead_S5_graceful_angel": {
+    "file": "female_lead_S5_graceful_angel.wav",
+    "gender": "FEMALE",
+    "label": "female lead S5 graceful angel",
+    "sha256": "56f2ed83f3d5d9c1d260d1b56df87a87f1e94ce0e4fdc018eb11562b0c87411e",
+    "alternate": null
+  },
+  "male_lead_M1_cinematic_narrator": {
+    "file": "male_lead_M1_cinematic_narrator.wav",
+    "gender": "MALE",
+    "label": "male lead M1 cinematic narrator",
+    "sha256": "ec6c07891b77a3cdf87f35b2e9458e3728105c93fd31d7719036ffc14099fdd6",
+    "alternate": null
+  },
+  "mom_01_caring_mother": {
+    "file": "mom_01_caring_mother.wav",
+    "gender": "FEMALE",
+    "label": "mom 01 caring mother",
+    "sha256": "000a530a8402847e7d95536f207ff94c69b3e6476ae8610c1cc21f15ee3b3390",
+    "alternate": null
+  },
+  "older_man_01_senior_uncle": {
+    "file": "older_man_01_senior_uncle.wav",
+    "gender": "MALE",
+    "label": "older man 01 senior uncle",
+    "sha256": "cd725856620b65e88f91ed1efcf5d002acefb2e8b17cd393252eff34783a9477",
+    "alternate": null
+  }
+}

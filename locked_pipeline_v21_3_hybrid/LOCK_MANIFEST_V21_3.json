@@ -1,0 +1,134 @@
+{
+  "version": "v21.3-HYBRID-LOCKED",
+  "locked_at": "2026-12-17T00:35:27.066186+00:00",
+  "code_files": {
+    "khmer_dub_pro_v21_3_hybrid.py": "40296a11f62a268375436ec752c0d9b5018e235a3d0cb546002bf39c1ec1d431",
+    "khmer_dub_pro_v21_hybrid.py": "0ea23ead8171b2cf61564a6b03b8eea55ab5c920f626651828801096614ffe75",
+    "khmer_dub_pro_v20.py": "73d58398bebf853ad4282ff1783f2da5ea73bee9d08e7b85216f07b4888fb8ab",
+    "run_v8_mode.py": "fada1ab5a53095ee8f6a358a0d97200825179ae83c902df7bf44b61088007c3d",
+    "khmer_dub_pro_cli.py": "9b551e72f7142029b0543f3fe657acf4edf8e38ff5997e349430321f16091456",
+    "avsd_movie_diarizer.py": "6e3597a263af340b60ab0e7970294caaf32c11e71d987aba23f2c90e989d9ac0",
+    "precision_turn_builder.py": "e028e34831e33ee6c8798ff94a54c9bdf155ee63a55949525a8bf4887e2cf624",
+    "cast_manager.py": "6955b367cce05ac387451b7fe9bf4d319635734812f98de50648dc7f319fb05c",
+    "video_orientation.py": "c3129448b27de80c111d7221fb1b54af73b6c7ab27d750bbbf43bd2fe64bc2bb",
+    "ocr_strip_worker.py": "62ce3007c48488af05e008907545e45c067e005931bc23642e4de94420ced352",
+    "funasr_worker.py": "6a50136211cf288d2aa14a6f7d1b2642c83eb3dbc777994ceb5132552578b60e",
+    "voxcpm2_turbo.py": "9a0db3980af0f5e4bc83050845a3c1d49d4f6197f2b2bfa290c03f116f7466cc",
+    "visual_face_worker.py": "2d1c5c775992c23b048b31ace3a985a2f62a7f662aeeecb864c9457fd211b1c2",
+    "references\\four_voices_manifest.json": "80aaddda6bd1cbc9ca75ba8887e4a09a2011e7fd92a0f6753b1dac722d37e286",
+    "references\\selected_voices_pack\\selected_voices_manifest.json": "0e35436e284cc3780efb4c49fd44dc451a72c2ea144ea12bbc80853080eb61d7",
+    "branding_assets\\promelody\\promelody_badge_static_264x348.png": "529e835ac4a26da2f227c6d56f2edb5cf8cf7f31b3265c8b938a99bfcc78c1f5",
+    "branding_assets\\promelody\\promelody_halo_296.png": "08819abd6f6a89cf02857b488fcd7062716bd887f622556f3f92910c94d5aa31",
+    "branding_assets\\promelody\\promelody_watermark_diag.png": "d78f6f90708434a3428cb0b2b39aff9efc2865492194a06d75fd557887be2b8f",
+    "branding_assets\\kroeung\\kroeung_badge_static_264x348.png": "d46eb4d4090afe68f3ecd96321e6f2c3ea1859914ab5c540bd4738cd5fe5ee7b",
+    "branding_assets\\kroeung\\kroeung_halo_296.png": "5de42c40f0bca51148da28102ab9eb10c6a9294eb624e88a1bdb79be1e20c11f",
+    "branding_assets\\kroeung\\kroeung_watermark_diag.png": "ab336536c0d490ec72075628183cd5243645d6148a6e3861ccae2fa0bcb850de",
+    "branding_assets\\aetherwalk\\aetherwalk_badge_static_264x348.png": "47b9eb4f5a787cf4b54dcafff358a9be9103c67464178aeda9e48affccae5773",
+    "branding_assets\\aetherwalk\\aetherwalk_halo_296.png": "d27b3c58b3e0323dbbc7ea442dcb16f467a9d09395452a35251cc4f827639ea2",
+    "branding_assets\\aetherwalk\\aetherwalk_watermark_diag.png": "67f87a5a57c305aa098b1637df3e339f781f0ac1f4d49cd07e17f37e8e533b6e"
+  },
+  "voice_files": {
+    "CEO_MALE__CEO_MALE_v20clean.wav": {
+      "role": "CEO_MALE",
+      "gender": "MALE",
+      "path": "references/_sanitized_v20/CEO_MALE_v20clean.wav",
+      "sha256": "c2a14b0ee6ae256f179e36fbb9e0585ffa5fe7f843f0cc235529296310e91a7c"
+    },
+    "ELDER_MALE__voice_03_master_elder.wav": {
+      "role": "ELDER_MALE",
+      "gender": "MALE",
+      "path": "references/new_5_voices/voice_03_master_elder.wav",
+      "sha256": "8843f950e4a9c1d5984b3d03f7b1ee85c465142123494376e740559331d7d906"
+    },
+    "GENTLE_LADY_FEMALE__GENTLE_LADY_FEMALE_v20clean.wav": {
+      "role": "GENTLE_LADY_FEMALE",
+      "gender": "FEMALE",
+      "path": "references/_sanitized_v20/GENTLE_LADY_FEMALE_v20clean.wav",
+      "sha256": "d65f346fbd539b4777f427af0e2fc768029cfc68e3e2f8134f402a14165a124d"
+    },
+    "HEROINE_FEMALE__HEROINE_FEMALE_v20clean.wav": {
+      "role": "HEROINE_FEMALE",
+      "gender": "FEMALE",
+      "path": "references/_sanitized_v20/HEROINE_FEMALE_v20clean.wav",
+      "sha256": "134fd726818a81214fb574524e3d87f9ca550eab10ad28e931a0e9cf0fdfa4f4"
+    },
+    "HERO_MALE__voice_01_hero_male.wav": {
+      "role": "HERO_MALE",
+      "gender": "MALE",
+      "path": "references/new_5_voices/voice_01_hero_male.wav",
+      "sha256": "7fae3ed18e69c3b02cfd49b62bfe5197d52fc198ad17b8bf450da3914a0d8ce5"
+    },
+    "LIVELY_FEMALE__LIVELY_FEMALE_v20clean.wav": {
+      "role": "LIVELY_FEMALE",
+      "gender": "FEMALE",
+      "path": "references/_sanitized_v20/LIVELY_FEMALE_v20clean.wav",
+      "sha256": "c219422c92178c3d2b2dc924fe2f98bfcc9b4aef6081bb5fbabf5e8173b8c811"
+    },
+    "PACK_F1_SENIOR__PACK_F1_SENIOR_v20clean.wav": {
+      "role": "PACK_F1_SENIOR",
+      "gender": "FEMALE",
+      "path": "references/_sanitized_v20/PACK_F1_SENIOR_v20clean.wav",
+      "sha256": "058601fcbaf9dbd479d7c2816985c6a391f095b540b86e83de4b381e24d04ee8"
+    },
+    "PACK_F2_GENTLE__PACK_F2_GENTLE_v20clean.wav": {
+      "role": "PACK_F2_GENTLE",
+      "gender": "FEMALE",
+      "path": "references/_sanitized_v20/PACK_F2_GENTLE_v20clean.wav",
+      "sha256": "cf67a9679dd1a41ecc6575d98ce036681f871b16d0582fa0fe3d158774ee4eab"
+    },
+    "PACK_F5_ACTION__PACK_F5_ACTION_v20clean.wav": {
+      "role": "PACK_F5_ACTION",
+      "gender": "FEMALE",
+      "path": "references/_sanitized_v20/PACK_F5_ACTION_v20clean.wav",
+      "sha256": "629bdf1e4c19bca51a2899b93d984edfbb46c4ab44aaf6178e02e7eddc32e89c"
+    },
+    "PACK_M1_CINEMATIC__PACK_M1_CINEMATIC_v20clean.wav": {
+      "role": "PACK_M1_CINEMATIC",
+      "gender": "MALE",
+      "path": "references/_sanitized_v20/PACK_M1_CINEMATIC_v20clean.wav",
+      "sha256": "1871b7e6cc08894272a042c3e563e53cf967be70dbadfda330fe0d2f47ff394b"
+    },
+    "PACK_M4_WHISPER__PACK_M4_WHISPER_v20clean.wav": {
+      "role": "PACK_M4_WHISPER",
+      "gender": "MALE",
+      "path": "references/_sanitized_v20/PACK_M4_WHISPER_v20clean.wav",
+      "sha256": "c8c61b03091cabb7cb0f74fd2a9da7e35ce95eb0296a2cb134f0a3d742b08ccd"
+    },
+    "PACK_M5_ACTION__PACK_M5_ACTION_v20clean.wav": {
+      "role": "PACK_M5_ACTION",
+      "gender": "MALE",
+      "path": "references/_sanitized_v20/PACK_M5_ACTION_v20clean.wav",
+      "sha256": "15e279bdafccd57cbf1ce96a9b549ddb6fe9feedbf965671ca15dfb5f858825b"
+    },
+    "PACK_M7_ANTIHERO__PACK_M7_ANTIHERO_v20clean.wav": {
+      "role": "PACK_M7_ANTIHERO",
+      "gender": "MALE",
+      "path": "references/_sanitized_v20/PACK_M7_ANTIHERO_v20clean.wav",
+      "sha256": "123e8c39364e569c2aace1140c80afe9598bacd25715b1b5f138f501d873f779"
+    },
+    "PACK_M8_YOUTHFUL__PACK_M8_YOUTHFUL_v20clean.wav": {
+      "role": "PACK_M8_YOUTHFUL",
+      "gender": "MALE",
+      "path": "references/_sanitized_v20/PACK_M8_YOUTHFUL_v20clean.wav",
+      "sha256": "33ab024db2b037c16f236c96e2ce197f205db17de772ba7b03639c2575b4bf6e"
+    },
+    "PACK_S5_GRACEFUL__PACK_S5_GRACEFUL_v20clean.wav": {
+      "role": "PACK_S5_GRACEFUL",
+      "gender": "FEMALE",
+      "path": "references/_sanitized_v20/PACK_S5_GRACEFUL_v20clean.wav",
+      "sha256": "cfd2492ca7b02c5278a6a1a83ae987dd0ec39d8f1d2cc822d7a44078ea8c027a"
+    },
+    "PRO_DRAMA_FEMALE__pro_drama_female_ref.wav": {
+      "role": "PRO_DRAMA_FEMALE",
+      "gender": "FEMALE",
+      "path": "references/pro_drama_female_ref.wav",
+      "sha256": "3826eba4bb5229d19f103077d6550b52b35a9385d1cfd2d79cd9b7d77b5be35e"
+    },
+    "USER_DRAMA_MALE__USER_DRAMA_MALE_v20clean.wav": {
+      "role": "USER_DRAMA_MALE",
+      "gender": "MALE",
+      "path": "references/_sanitized_v20/USER_DRAMA_MALE_v20clean.wav",
+      "sha256": "437e9e675ea0665fa32d9893efa52e7ec082e07950b950aa0476b6e62431debe"
+    }
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "pipeline": "V22003",
+  "notes": "",
+  "voices": [
+    {
+      "voice": "M4_horror_whisper",
+      "alternate": null,
+      "gender": "MALE",
+      "age": 25,
+      "selection": "Second male lead",
+      "custom": "",
+      "role": "Second male lead"
+    },
+    {
+      "voice": "M2_hero_male",
+      "alternate": null,
+      "gender": "MALE",
+      "age": 30,
+      "selection": "Supporting character",
+      "custom": "",
+      "role": "Supporting character"
+    },
+    {
+      "voice": "M5_confident_action",
+      "alternate": null,
+      "gender": "MALE",
+      "age": 30,
+      "selection": "Uncle",
+      "custom": "",
+      "role": "Uncle"
+    },
+    {
+      "voice": "M7_brooding_antihero",
+      "alternate": null,
+      "gender": "MALE",
+      "age": 40,
+      "selection": "Father figure",
+      "custom": "",
+      "role": "Father figure"
+    },
+    {
+      "voice": "M8_youthful_charming",
+      "alternate": null,
+      "gender": "MALE",
+      "age": 30,
+      "selection": "Elder",
+      "custom": "",
+      "role": "Elder"
+    },
+    {
+      "voice": "P02",
+      "alternate": null,
+      "gender": "MALE",
+      "age": 24,
+      "selection": "CEO",
+      "custom": "",
+      "role": "CEO"
+    },
+    {
+      "voice": "P04",
+      "alternate": null,
+      "gender": "MALE",
+      "age": 30,
+      "selection": "Male lead",
+      "custom": "",
+      "role": "Male lead"
+    },
+    {
+      "voice": "P05",
+      "alternate": null,
+      "gender": "MALE",
+      "age": 60,
+      "selection": "Grandfather",
+      "custom": "",
+      "role": "Grandfather"
+    },
+    {
+      "voice": "P06",
+      "alternate": "M8",
+      "gender": "MALE",
+      "age": 28,
+      "selection": "Elder",
+      "custom": "",
+      "role": "Elder"
+    },
+    {
+      "voice": "P12",
+      "alternate": "M4",
+      "gender": "MALE",
+      "age": 30,
+      "selection": "Uncle",
+      "custom": "",
+      "role": "Uncle"
+    },
+    {
+      "voice": "P14",
+      "alternate": null,
+      "gender": "MALE",
+      "age": 50,
+      "selection": "Uncle",
+      "custom": "",
+      "role": "Uncle"
+    },
+    {
+      "voice": "child_02_young_boy",
+      "alternate": null,
+      "gender": "MALE",
+      "age": 5,
+      "selection": "Son",
+      "custom": "",
+      "role": "Son"
+    },
+    {
+      "voice": "dad_01_warm_father",
+      "alternate": null,
+      "gender": "MALE",
+      "age": 70,
+      "selection": "Grandfather",
+      "custom": "",
+      "role": "Grandfather"
+    },
+    {
+      "voice": "male_lead_M1_cinematic_narrator",
+      "alternate": null,
+      "gender": "MALE",
+      "age": 25,
+      "selection": "CEO",
+      "custom": "",
+      "role": "CEO"
+    },
+    {
+      "voice": "older_man_01_senior_uncle",
+      "alternate": null,
+      "gender": "MALE",
+      "age": 80,
+      "selection": "Grandfather",
+      "custom": "",
+      "role": "Grandfather"
+    },
+    {
+      "voice": "F1_heroine_female",
+      "alternate": null,
+      "gender": "FEMALE",
+      "age": 65,
+      "selection": "Grandmother",
+      "custom": "",
+      "role": "Grandmother"
+    },
+    {
+      "voice": "F2_sweet_romantic",
+      "alternate": null,
+      "gender": "FEMALE",
+      "age": 50,
+      "selection": "Mother",
+      "custom": "",
+      "role": "Mother"
+    },
+    {
+      "voice": "F3_strong_independent",
+      "alternate": null,
+      "gender": "FEMALE",
+      "age": 70,
+      "selection": "Grandmother",
+      "custom": "",
+      "role": "Grandmother"
+    },
+    {
+      "voice": "F4_emotional_drama",
+      "alternate": null,
+      "gender": "FEMALE",
+      "age": 70,
+      "selection": "Grandmother",
+      "custom": "",
+      "role": "Grandmother"
+    },
+    {
+      "voice": "F7_pure_youthful",
+      "alternate": null,
+      "gender": "FEMALE",
+      "age": 40,
+      "selection": "Supporting character",
+      "custom": "",
+      "role": "Supporting character"
+    },
+    {
+      "voice": "P01",
+      "alternate": null,
+      "gender": "FEMALE",
+      "age": null,
+      "selection": "Young girl",
+      "custom": "",
+      "role": "Young girl"
+    },
+    {
+      "voice": "P03",
+      "alternate": "F2",
+      "gender": "FEMALE",
+      "age": 40,
+      "selection": "Aunt",
+      "custom": "",
+      "role": "Aunt"
+    },
+    {
+      "voice": "P07",
+      "alternate": "S5",
+      "gender": "FEMALE",
+      "age": 25,
+      "selection": "Second female lead",
+      "custom": "",
+      "role": "Second female lead"
+    },
+    {
+      "voice": "P08",
+      "alternate": null,
+      "gender": "FEMALE",
+      "age": 25,
+      "selection": "Female lead",
+      "custom": "",
+      "role": "Female lead"
+    },
+    {
+      "voice": "P09",
+      "alternate": "F1",
+      "gender": "FEMALE",
+      "age": 50,
+      "selection": "Mother",
+      "custom": "",
+      "role": "Mother"
+    },
+    {
+      "voice": "P10",
+      "alternate": "F5",
+      "gender": "FEMALE",
+      "age": 30,
+      "selection": "Aunt",
+      "custom": "",
+      "role": "Aunt"
+    },
+    {
+      "voice": "P11",
+      "alternate": null,
+      "gender": "FEMALE",
+      "age": 60,
+      "selection": "Mother",
+      "custom": "",
+      "role": "Mother"
+    },
+    {
+      "voice": "P15",
+      "alternate": null,
+      "gender": "FEMALE",
+      "age": 40,
+      "selection": "Aunt",
+      "custom": "",
+      "role": "Aunt"
+    },
+    {
+      "voice": "P16",
+      "alternate": null,
+      "gender": "FEMALE",
+      "age": 80,
+      "selection": "Grandmother",
+      "custom": "",
+      "role": "Grandmother"
+    },
+    {
+      "voice": "P17",
+      "alternate": null,
+      "gender": "FEMALE",
+      "age": 30,
+      "selection": "Supporting character",
+      "custom": "",
+      "role": "Supporting character"
+    },
+    {
+      "voice": "female_lead_F5_brave_action",
+      "alternate": null,
+      "gender": "FEMALE",
+      "age": 35,
+      "selection": "Supporting character",
+      "custom": "",
+      "role": "Supporting character"
+    },
+    {
+      "voice": "female_lead_S2_pure_sunshine",
+      "alternate": null,
+      "gender": "FEMALE",
+      "age": 30,
+      "selection": "Supporting character",
+      "custom": "",
+      "role": "Supporting character"
+    },
+    {
+      "voice": "female_lead_S5_graceful_angel",
+      "alternate": null,
+      "gender": "FEMALE",
+      "age": 25,
+      "selection": "Young girl",
+      "custom": "",
+      "role": "Young girl"
+    },
+    {
+      "voice": "mom_01_caring_mother",
+      "alternate": null,
+      "gender": "FEMALE",
+      "age": 80,
+      "selection": "Grandmother",
+      "custom": "",
+      "role": "Grandmother"
+    }
+  ]
+}
