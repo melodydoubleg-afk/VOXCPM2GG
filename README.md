@@ -43,3 +43,10 @@ Each command launches its pipeline in a fresh process to isolate runtime hooks. 
 ```
 
 The V22004 tests use the local voice bank and saved five-minute replay fixtures. API tests simulate requests. Offline tests do not establish live dubbing quality or subscription status.
+## Privacy checks
+
+The workspace keeps credentials, models, recordings, exports and reference media local. The shared voice configuration contains roles and age preferences. Keep the GitHub repository private. Use PlusKey.cmd on a trusted Windows machine for V22004 and never paste keys into tracked files.
+
+Enable the guard for each clone with `git config --local core.hooksPath .githooks`. Run `python -I -B tools/check_repository.py --history` for a full scan. The pre-commit hook scans staged contents and the pre-push hook scans reachable history. Both checks reject known key values, common credential patterns, profile paths, binary files and files over 10 MiB. Pattern checks cannot identify every sensitive string. Review changes manually too.
+
+The release tags were sanitized before publication. Their IDs differ from the original local migration. Use the sanitized tags for rollbacks. No local recovery bundle should be committed or pushed. The legacy film-specific r2film.py helper takes its source path from VOXCPM2_R2_MOVIE.

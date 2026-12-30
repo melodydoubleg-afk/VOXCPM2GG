@@ -1,0 +1,7 @@
+# Documentation only. No credentials are included.
+# Use PlusKey.cmd locally for V22004. Its protected key is stored outside Git.
+# Older launchers can also read these environment variables.
+GEMINI_API_KEY=
+GEMINI_API_KEYS=
+# Optional input for the legacy R2 film-specific helper.
+VOXCPM2_R2_MOVIE=
