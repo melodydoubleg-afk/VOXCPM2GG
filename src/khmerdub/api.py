@@ -160,7 +160,7 @@ def verify_paid_api_key(
     missing = [m for m in required_models if m not in flash_models]
     return {
         "ok": True,
-        "key_suffix": api_key[-4:],
+        "billing_verified": False,
         "flash_models": flash_models,
         "missing_preferred": missing,
     }
@@ -473,11 +473,11 @@ def install_api_hardening(
 ) -> Dict[str, Any]:
     """Enforce paid-only Gemini API access, 90s request timeouts, and retry/recovery in V22004."""
     key = api_key if api_key is not None else load_paid_api_key()
-    verification: Dict[str, Any] = {"ok": True, "key_suffix": key[-4:], "skipped": not verify}
+    verification: Dict[str, Any] = {"ok": True, "billing_verified": False, "skipped": not verify}
     if verify:
         verification = verify_paid_api_key(key)
         print(
-            f"V22004 paid API key verified (...{verification['key_suffix']}), "
+            "V22004 Gemini key accepted (billing tier not checked), "
             f"{len(verification['flash_models'])} Flash models available",
             flush=True,
         )

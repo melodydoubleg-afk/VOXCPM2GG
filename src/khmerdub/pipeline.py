@@ -8,7 +8,7 @@ from . import worker
 from .api import install_api_hardening, load_paid_api_key, verify_paid_api_key
 ROOT=Path(__file__).resolve().parents[2]
 
-def install(t,folder,bank):
+def install(t,folder,bank,corrections=None,previous=None):
     import turbo222_speakers as sp,turbo222_audio as audio,khmer_dub_pro_cli as k
     from turbo222_review_hooks import install as review
     from turbo222_wife_lock import reconcile
@@ -31,6 +31,10 @@ def install(t,folder,bank):
         conflicts=load(path)['conflicts']
         for c in rows:classify(c,conflicts)
         save(work/'pre_review04.json',rows)
+        if corrections:
+            from .corrections import apply_review
+            rows=apply_review(rows,cast,corrections,folder.parent.name)
+            save(work/'applied_review.json',corrections)
         adjudicate(t,clip,rows,cast,work)
         path=folder/'voices.json'
         previous=load(path) if path.exists() else {}
@@ -46,14 +50,26 @@ def install(t,folder,bank):
         save(work/'voice_map.json',{c['character_id']:c['voice_file'] for c in rows})
         return rows
     def translate_v22004(cues,work_dir,total_dur,speech_style='day2day'):
-        from .translation import translate_cues_v22004
+        from .translation import translate_cues_v22004,is_clean_khmer_line
+        if corrections and corrections.get('script'):
+            work=Path(work_dir)
+            script=corrections['script']
+            if len(cues)!=len(script):raise ValueError('Review script length changed')
+            for i,(c,line) in enumerate(zip(cues,script)):
+                if (line['source_ids']!=c['source_ids'] or line['chinese']!=c['chinese']
+                    or line['speaker']!=c['character_id'] or not is_clean_khmer_line(c['chinese'],line['spoken'])):
+                    raise ValueError('Review script does not match cue '+str(c['id']))
+                c.update(khmer_spoken=line['spoken'],khmer_sub=line['spoken'],speech_style=speech_style,
+                         avail_sec=k.compute_available_window(cues,i,total_dur))
+            save(work/'glossary04.json',load(previous/work.name/'glossary04.json'))
+            return cues
         return translate_cues_v22004(k,active,cues,work_dir,total_dur,speech_style=speech_style)
     def voice(cues,*args,**kwargs):
         if not expected or len(expected)!=len(cues) or any(expected.get(c['id'])!=(c['character_id'],c['voice_id'],c['start'],c['chinese']) for c in cues):raise ValueError('Identity changed in translation')
         verify(cues,bank)
         if any(not c.get('khmer_spoken','').strip() for c in cues):raise ValueError('Empty translation')
         cues.sort(key=lambda c:c['start'])
-        return active_audio.master(k,active,bank,cues,*args,**kwargs)
+        return active_audio.master(k,active,bank,cues,*args,previous=previous,**kwargs)
     sp.run=process;k.stage3_translate_parallel=translate_v22004;audio.master=voice
 
 def checks(report,video,seconds):
@@ -124,7 +140,7 @@ def configure(t,folder,args,bank,verify_key=True,paid_key=None):
     original=t._install_v22_hybrid_patches
     def patched():
         original()
-        install(t,folder,bank)
+        install(t,folder,bank,getattr(args,'corrections',None),getattr(args,'previous',None))
     t._install_v22_hybrid_patches=patched
     # Keep stderr for failed concatenation, then retry with local relative inputs.
     run=subprocess.run
@@ -146,6 +162,7 @@ def main():
     p.add_argument('--duration',type=int,default=0)
     p.add_argument('--start',type=int,default=0)
     p.add_argument('--cast',type=Path)
+    p.add_argument('--review',type=Path,help='Local source-specific cue corrections')
     p.add_argument('--verify-key',action='store_true',help='Verify paid Gemini API key and exit')
     args=p.parse_args()
     if args.verify_key:
@@ -158,6 +175,11 @@ def main():
     key=hashlib.sha256(f'{movie}:{movie.stat().st_size}:{movie.stat().st_mtime_ns}'.encode()).hexdigest()[:12]
     bank=library()
     version=digest([bank,load(ROOT/'config'/'selected_voices.json')['source_sha256']])
+    args.corrections=load(args.review) if args.review else None
+    if args.review:
+        if not args.corrections:raise ValueError('Empty review')
+        args.previous=ROOT/'KhmerDub_Output'/'V22004'/key/f'{args.start}_{args.duration}_{version[:8]}'
+        version=digest([version,args.corrections])
     folder=ROOT/'KhmerDub_Output'/'V22004'/key/f'{args.start}_{args.duration}_{version[:8]}'
     drafts=folder/'previews';drafts.mkdir(parents=True,exist_ok=True)
     print('V22004',folder,flush=True)

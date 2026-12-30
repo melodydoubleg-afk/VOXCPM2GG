@@ -56,7 +56,7 @@ def adjudicate(t,clip,rows,cast,work):
 def join_turns(rows):
     out=[]
     for c in rows:
-        c['source_ids']=[c['id']]
+        c['source_ids']=c.get('reviewed_ids',[c['id']])
         p=out[-1] if out else None
         if (p and p['character_id']==c['character_id'] and not any(x.get('speaker_flags') or x.get('is_overlap') or locked(x) for x in (p,c))
             and -.04<=c['start']-p['end']<=.26 and c['end']-p['start']<=3.6
