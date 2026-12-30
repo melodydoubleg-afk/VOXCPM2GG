@@ -2,7 +2,7 @@
   "pipeline": "V22003",
   "status": "selected",
   "scope": "cross_movie_voice_preferences",
-  "source": "V22003_library_corrected.json",
+  "source": "voice_library.json",
   "source_sha256": "5f402e195fe46d3055140c7a8c397e81eaa0251fe1ff0992eb14aa64e64339d5",
   "voice_count": 34,
   "voice_ids": [
