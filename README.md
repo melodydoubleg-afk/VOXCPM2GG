@@ -1,6 +1,6 @@
 # VOXCPM2
 
-One local Git repository for Khmer movie dubbing. Run these PowerShell commands from the project root.
+One private Git repository for Khmer movie dubbing. Use `develop` for changes and `main` for accepted releases. Run these PowerShell commands from the project root.
 
 ```powershell
 .\.venv\Scripts\python.exe main.py --version
